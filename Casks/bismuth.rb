@@ -14,7 +14,6 @@ cask "bismuth" do
   desc "Local-first knowledge vault with a live graph, bases and AI chat"
   homepage "https://github.com/michaelslain/bismuth"
 
-  auto_updates true
   depends_on :macos
 
   app "Bismuth.app"
